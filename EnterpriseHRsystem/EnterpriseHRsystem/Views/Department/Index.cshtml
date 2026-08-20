@@ -1,0 +1,51 @@
+﻿@model IEnumerable<EnterpriseHRsystem.Models.Department>
+
+@{
+    ViewData["Title"] = "Departments";
+}
+
+<h2>Departments</h2>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">@TempData["Success"]</div>
+}
+
+@if (User.IsInRole("Admin") || User.IsInRole("HRManager"))
+{
+    <div class="page-actions">
+        <a asp-action="Create" class="btn btn-primary">+ Add New Department</a>
+    </div>
+}
+
+<div class="table-responsive">
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Code</th>
+                <th>Description</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.DepartmentName</td>
+                    <td>@item.DepartmentCode</td>
+                    <td>@item.Description</td>
+                    <td>
+                        @(item.IsActive ? "Active" : "Inactive")
+                    </td>
+                    <td>
+                        <a asp-action="Details" asp-route-id="@item.DepartmentId" class="btn btn-sm btn-info">View</a>
+                        <a asp-action="Edit" asp-route-id="@item.DepartmentId" class="btn btn-sm btn-warning">Edit</a>
+                        <a asp-action="Delete" asp-route-id="@item.DepartmentId" class="btn btn-sm btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,107 @@
+﻿@model EnterpriseHRsystem.Models.DashboardViewModel
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="row">
+    <div class="col-md-3 mb-4">
+        <div class="stat-card stat-navy">
+            <div class="stat-label">Total Departments</div>
+            <div class="stat-value">@Model.TotalDepartments</div>
+            <a href="/Department">View Details &raquo;</a>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="stat-card stat-gold">
+            <div class="stat-label">Total Employees</div>
+            <div class="stat-value">@Model.TotalEmployees</div>
+            <a href="/Employee">View Details &raquo;</a>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="stat-card stat-mint">
+            <div class="stat-label">Active Employees</div>
+            <div class="stat-value">@Model.ActiveEmployees</div>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="stat-card stat-slate">
+            <div class="stat-label">Inactive Employees</div>
+            <div class="stat-value">@Model.InactiveEmployees</div>
+        </div>
+    </div>
+</div>
+
+<div class="dashboard-grid">
+    <!-- Department Breakdown -->
+    <div class="panel">
+        <h3 class="panel-title">Employees by Department</h3>
+
+        @if (Model.EmployeesByDepartment.Any())
+        {
+            @foreach (var dept in Model.EmployeesByDepartment)
+            {
+                var percent = Model.TotalEmployees > 0
+                    ? Math.Round((double)dept.EmployeeCount / Model.TotalEmployees * 100)
+                    : 0;
+
+                <div class="dept-row">
+                    <div class="dept-row-top">
+                        <span class="dept-name">@dept.DepartmentName</span>
+                        <span class="dept-count">@dept.EmployeeCount</span>
+                    </div>
+                    <div class="dept-bar-track">
+                        <div class="dept-bar-fill" style="width:@percent%"></div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <p class="text-muted">No departments found.</p>
+        }
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="panel">
+        <h3 class="panel-title">Quick Actions</h3>
+
+        <div class="quick-actions">
+            <a href="/Department/Create" class="quick-action">
+                <span class="quick-icon quick-icon-navy">+</span>
+                <div>
+                    <div class="quick-title">Add Department</div>
+                    <div class="quick-sub">Create a new department</div>
+                </div>
+            </a>
+
+            <a href="/Employee/Create" class="quick-action">
+                <span class="quick-icon quick-icon-gold">+</span>
+                <div>
+                    <div class="quick-title">Add Employee</div>
+                    <div class="quick-sub">Register a new employee</div>
+                </div>
+            </a>
+
+            <a href="/Employee/Search" class="quick-action">
+                <span class="quick-icon quick-icon-mint">🔍</span>
+                <div>
+                    <div class="quick-title">Search Employees</div>
+                    <div class="quick-sub">Find by name, email or department</div>
+                </div>
+            </a>
+
+            <a href="/Department" class="quick-action">
+                <span class="quick-icon quick-icon-slate">☰</span>
+                <div>
+                    <div class="quick-title">View All Departments</div>
+                    <div class="quick-sub">Manage department list</div>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>

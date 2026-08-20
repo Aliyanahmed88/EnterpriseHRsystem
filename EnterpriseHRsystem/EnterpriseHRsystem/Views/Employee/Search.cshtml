@@ -1,0 +1,64 @@
+﻿@model IEnumerable<EnterpriseHRsystem.Models.Employee>
+
+@{
+    ViewData["Title"] = "Search Employees";
+}
+
+<h2>Search Employees</h2>
+
+<form asp-action="Search" method="get" class="search-form mb-4">
+    <div class="search-row">
+        <input type="text" name="searchTerm" value="@ViewBag.SearchTerm"
+               class="form-control" placeholder="Search by name, email or phone..." />
+
+        <select name="departmentId" class="form-control" asp-items="ViewBag.Departments">
+            <option value="">-- All Departments --</option>
+        </select>
+
+        <div class="search-actions">
+            <button type="submit" class="btn btn-primary">Search</button>
+            <a asp-action="Search" class="btn btn-secondary">Reset</a>
+        </div>
+    </div>
+</form>
+
+@if (Model != null && Model.Any())
+{
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Department</th>
+                    <th>Salary</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.EmployeeName</td>
+                        <td>@item.Email</td>
+                        <td>@item.PhoneNumber</td>
+                        <td>@item.Department?.DepartmentName</td>
+                        <td>@item.Salary.ToString("N2")</td>
+                        <td>@(item.IsActive ? "Active" : "Inactive")</td>
+                        <td>
+                            <a asp-action="Details" asp-route-id="@item.EmployeeId" class="btn btn-sm btn-info">View</a>
+                            <a asp-action="Edit" asp-route-id="@item.EmployeeId" class="btn btn-sm btn-warning">Edit</a>
+                            <a asp-action="Delete" asp-route-id="@item.EmployeeId" class="btn btn-sm btn-danger">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+else
+{
+    <p class="text-muted">No employees found matching your search.</p>
+}

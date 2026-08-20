@@ -1,0 +1,27 @@
+﻿@model EnterpriseHRsystem.Models.Department
+
+@{
+    ViewData["Title"] = "Department Details";
+}
+
+<h2>Department Details</h2>
+
+<dl class="row">
+    <dt class="col-sm-2">Name</dt>
+    <dd class="col-sm-10">@Model.DepartmentName</dd>
+
+    <dt class="col-sm-2">Code</dt>
+    <dd class="col-sm-10">@Model.DepartmentCode</dd>
+
+    <dt class="col-sm-2">Description</dt>
+    <dd class="col-sm-10">@Model.Description</dd>
+
+    <dt class="col-sm-2">Status</dt>
+    <dd class="col-sm-10">@(Model.IsActive ? "Active" : "Inactive")</dd>
+
+    <dt class="col-sm-2">Created Date</dt>
+    <dd class="col-sm-10">@Model.CreatedDate.ToShortDateString()</dd>
+</dl>
+
+<a asp-action="Edit" asp-route-id="@Model.DepartmentId" class="btn btn-warning">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>

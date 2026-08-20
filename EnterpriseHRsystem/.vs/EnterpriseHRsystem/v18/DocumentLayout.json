@@ -1,0 +1,517 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\usermanagement\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\usermanagement\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\employee\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\employee\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\models\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\controllers\\usermanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\controllers\\usermanagementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\models\\userroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\models\\userroleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\wwwroot\\css\\enterprisehrsystem.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\wwwroot\\css\\enterprisehrsystem.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\models\\authviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\models\\authviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|c:\\users\\aliya\\desktop\\enterprisehrsystem\\enterprisehrsystem\\enterprisehrsystem\\migrations\\20260725112943_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DD1295-41BA-4DCD-99A3-026FCF9759AC}|EnterpriseHRsystem\\EnterpriseHRsystem.csproj|solutionrelative:enterprisehrsystem\\migrations\\20260725112943_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\UserManagement\\Index.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\UserManagement\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\UserManagement\\Index.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\UserManagement\\Index.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwDYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T12:48:04.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\SeedData.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Models\\SeedData.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\SeedData.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Models\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:25:17.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Employee\\Search.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Employee\\Search.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Employee\\Search.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Employee\\Search.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwDcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T11:55:01.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAAKsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:43:20.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\appsettings.json",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\appsettings.json",
+              "RelativeToolTip": "EnterpriseHRsystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-25T11:26:50.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EnterpriseHRsystem.css",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\wwwroot\\css\\EnterpriseHRsystem.css",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\wwwroot\\css\\EnterpriseHRsystem.css",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\wwwroot\\css\\EnterpriseHRsystem.css",
+              "RelativeToolTip": "EnterpriseHRsystem\\wwwroot\\css\\EnterpriseHRsystem.css",
+              "ViewState": "AgIAABEDAAAAAAAAAAAiwCwDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-25T11:41:24.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentCOntroller.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\DepartmentCOntroller.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Controllers\\DepartmentCOntroller.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\DepartmentCOntroller.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Controllers\\DepartmentCOntroller.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAowIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:43:15.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T12:00:24.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T11:40:49.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Program.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Program.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Program.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:25:37.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserManagementController.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\UserManagementController.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Controllers\\UserManagementController.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\UserManagementController.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Controllers\\UserManagementController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:46:21.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRoleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\UserRoleViewModel.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Models\\UserRoleViewModel.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\UserRoleViewModel.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Models\\UserRoleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:45:31.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Profile\\Index.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Profile\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Profile\\Index.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Profile\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-27T07:34:50.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T11:18:36.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwEYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T12:09:32.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\Employee.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Models\\Employee.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAB8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T07:28:13.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-27T07:32:14.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T07:34:11.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAowGcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:29:43.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_AuthLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Shared\\_AuthLayout.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Shared\\_AuthLayout.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Shared\\_AuthLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T12:31:19.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T12:32:20.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T12:35:12.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T12:35:33.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Department\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T11:58:17.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\AuthViewModels.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Models\\AuthViewModels.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\AuthViewModels.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Models\\AuthViewModels.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAsAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:28:16.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:21:56.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T12:21:30.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAB8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T12:09:04.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EnterpriseHRsystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAwwGoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-25T11:42:38.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260725112943_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Migrations\\20260725112943_Initial.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Migrations\\20260725112943_Initial.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Migrations\\20260725112943_Initial.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Migrations\\20260725112943_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T11:29:44.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "EnterpriseHRsystem\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\aliya\\Desktop\\EnterpriseHRsystem\\EnterpriseHRsystem\\EnterpriseHRsystem\\Models\\Department.cs",
+              "RelativeToolTip": "EnterpriseHRsystem\\Models\\Department.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T11:18:35.172Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
